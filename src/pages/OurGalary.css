@@ -1,0 +1,385 @@
+/* Gallery Container */
+.gallery-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 30px;
+  background: #040c14;
+}
+
+.gallery-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.gallery-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(40px, 5vw, 60px);
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.gallery-subtitle {
+  font-size: 18px;
+  color: #a0aec0;
+  letter-spacing: 0.5px;
+}
+
+/* Main Gallery */
+.main-gallery-wrapper {
+  position: relative;
+  margin-bottom: 50px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.main-gallery {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 20px 0;
+  scroll-snap-type: x mandatory;
+  /* Hide scrollbar */
+  scrollbar-width: none;
+}
+
+.main-gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.gallery-item {
+  flex: 0 0 400px;
+  height: 400px;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+  border: 2px solid rgba(0, 212, 255, 0.2);
+  scroll-snap-align: center;
+}
+
+.gallery-item:hover {
+  border-color: rgba(0, 212, 255, 0.5);
+  transform: scale(1.02);
+}
+
+.gallery-item.active {
+  border-color: #00d4ff;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  padding: 30px 20px;
+  display: flex;
+  align-items: flex-end;
+  height: 100px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover .image-overlay {
+  opacity: 1;
+}
+
+.image-overlay p {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Scroll Buttons */
+.scroll-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: rgba(0, 212, 255, 0.1);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  color: #00d4ff;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  z-index: 10;
+}
+
+.scroll-btn:hover {
+  background: rgba(0, 212, 255, 0.2);
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+  transform: scale(1.1);
+}
+
+.scroll-btn:active {
+  transform: scale(0.95);
+}
+
+/* Thumbnail Navigation */
+.thumbnail-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.thumbnails-wrapper {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 0;
+  scrollbar-width: none;
+  max-width: 900px;
+}
+
+.thumbnails-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.thumbnail {
+  flex: 0 0 80px;
+  height: 80px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+  opacity: 0.6;
+}
+
+.thumbnail:hover {
+  opacity: 0.8;
+  border-color: rgba(0, 212, 255, 0.4);
+}
+
+.thumbnail.active {
+  border-color: #00d4ff;
+  opacity: 1;
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.4);
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumb-scroll-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(0, 212, 255, 0.1);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  color: #00d4ff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.thumb-scroll-btn:hover {
+  background: rgba(0, 212, 255, 0.2);
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+  transform: scale(1.1);
+}
+
+.thumb-scroll-btn:active {
+  transform: scale(0.95);
+}
+
+/* Image Counter */
+.gallery-counter {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.gallery-counter p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #a0aec0;
+  letter-spacing: 1px;
+}
+
+/* ============================================
+   TABLET RESPONSIVE (768px and below)
+   ============================================ */
+
+@media (max-width: 768px) {
+  .gallery-container {
+    padding: 60px 20px;
+  }
+
+  .gallery-title {
+    font-size: clamp(30px, 4vw, 45px);
+  }
+
+  .gallery-subtitle {
+    font-size: 16px;
+  }
+
+  .main-gallery-wrapper {
+    margin-bottom: 40px;
+    gap: 10px;
+  }
+
+  .gallery-item {
+    flex: 0 0 300px;
+    height: 300px;
+  }
+
+  .scroll-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .thumbnail {
+    flex: 0 0 70px;
+    height: 70px;
+  }
+
+  .image-overlay {
+    height: 80px;
+    padding: 20px 15px;
+  }
+
+  .image-overlay p {
+    font-size: 14px;
+  }
+}
+
+/* ============================================
+   MOBILE RESPONSIVE (480px and below)
+   ============================================ */
+
+@media (max-width: 480px) {
+  .gallery-container {
+    padding: 50px 15px;
+  }
+
+  .gallery-header {
+    margin-bottom: 40px;
+  }
+
+  .gallery-title {
+    font-size: clamp(28px, 6vw, 40px);
+    margin-bottom: 10px;
+  }
+
+  .gallery-subtitle {
+    font-size: 14px;
+  }
+
+  .main-gallery-wrapper {
+    gap: 8px;
+    margin-bottom: 30px;
+  }
+
+  .gallery-item {
+    flex: 0 0 250px;
+    height: 250px;
+  }
+
+  .scroll-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .main-scroll-left,
+  .main-scroll-right {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 20;
+  }
+
+  .main-scroll-left {
+    left: 0;
+  }
+
+  .main-scroll-right {
+    right: 0;
+  }
+
+  .thumbnail-container {
+    gap: 10px;
+    margin-top: 30px;
+  }
+
+  .thumbnail {
+    flex: 0 0 60px;
+    height: 60px;
+  }
+
+  .thumb-scroll-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .image-overlay {
+    height: 70px;
+    padding: 15px 10px;
+  }
+
+  .image-overlay p {
+    font-size: 12px;
+  }
+
+  .gallery-counter p {
+    font-size: 14px;
+  }
+}
+
+/* ============================================
+   SMALL MOBILE (360px and below)
+   ============================================ */
+
+@media (max-width: 360px) {
+  .gallery-container {
+    padding: 40px 12px;
+  }
+
+  .gallery-item {
+    flex: 0 0 200px;
+    height: 200px;
+  }
+
+  .thumbnail {
+    flex: 0 0 50px;
+    height: 50px;
+  }
+
+  .scroll-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+  }
+}
