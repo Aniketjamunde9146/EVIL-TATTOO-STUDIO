@@ -1,16 +1,62 @@
-# React + Vite
+# EVIL-TATTOO-STUDIO
+=========================
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Description
+---------------
 
-Currently, two official plugins are available:
+Aniketjamunde9146/EVIL-TATTOO-STUDIO is a web application designed for the tattoo shop owner. Developed using CSS, JavaScript, and HTML, this project showcases a comprehensive and user-friendly platform for managing the studio's operations.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Installation
+---------------
 
-## React Compiler
+To get started with EVIL-TATTOO-STUDIO, follow these steps:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+#### Clone the Repository
 
-## Expanding the ESLint configuration
+```bash
+git clone https://github.com/Aniketjamunde9146/EVIL-TATTOO-STUDIO.git
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+#### Install Dependencies
+
+```bash
+npm install react react-dom react-icons
+```
+
+### Usage
+----
+
+To use EVIL-TATTOO-STUDIO, simply navigate to the project root directory and run the following command:
+
+```bash
+npm start
+```
+
+This will launch the application in your default web browser.
+
+### Features
+---------
+
+*   A user-friendly interface for managing tattoo artists and their portfolios
+*   A calendar system for scheduling appointments and sessions
+*   A secure payment gateway for processing transactions
+*   Real-time notifications for client bookings and cancellations
+
+### Tech Stack
+------------
+
+*   **Frontend:**
+    *   CSS
+    *   JavaScript
+    *   HTML
+*   **Backend:**
+    *   None (client-side only)
+*   **Dependencies:**
+    *   react
+    *   react-dom
+    *   react-icons
+*   **Scripts:**
+    *   dev
+    *   build
+    *   lint
+    *   preview
